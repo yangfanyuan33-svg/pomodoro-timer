@@ -1,0 +1,31 @@
+{
+  "name": "pomodoro-timer",
+  "version": "1.0.0",
+  "description": "一个简洁好用的桌面番茄钟应用",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac",
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.pomodoro.timer",
+    "productName": "番茄钟",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "assets/icon.png"
+    },
+    "win": {
+      "icon": "assets/icon.png"
+    },
+    "linux": {
+      "icon": "assets/icon.png"
+    }
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^42.3.0"
+  }
+}
